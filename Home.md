@@ -11,11 +11,11 @@ This project aims to create a chip-8 emulator to experience emulator development
 # Rule
 This project follows the rules below.
 
-1. Read a manual / documentation
+1. Read a manual / documentation like [Wiki CHIP-8](https://en.wikipedia.org/wiki/CHIP-8#Virtual_machine_description)
 2. Don't look at other's implementation or code itself unless absolutely necessary or inevitable.
 
 
 # Reference
 * https://multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/ 
-
+* https://en.wikipedia.org/wiki/CHIP-8#Virtual_machine_description
 

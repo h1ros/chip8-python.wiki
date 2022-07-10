@@ -4,7 +4,8 @@ Welcome to the chip8-python wiki!
 This project aims to create a chip-8 emulator to experience emulator development. 
 
 # Audience
-
+* those who has knowledge Python programming
+* those who has basic knowledge about computer (but I personally did not have computer science degree and believe I don't have much foundational knowledge.)
 
 
 # Rule

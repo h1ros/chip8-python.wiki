@@ -16,6 +16,9 @@ This project follows the rules below.
 
 
 # Reference
-* https://multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/ 
-* https://en.wikipedia.org/wiki/CHIP-8#Virtual_machine_description
+* Chip-8 Tutorial 
+    * https://tobiasvl.github.io/blog/write-a-chip-8-emulator/
+    * https://multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/ 
+* Chip-8 Documentation
+    * https://en.wikipedia.org/wiki/CHIP-8#Virtual_machine_description
 
